@@ -1,0 +1,19 @@
+.accueil-page
+{
+
+    
+
+    background-image: url("https://localhost:7049/images/backgroundimg.jpg");
+  background-size: cover; 
+  background-position: center;
+  height: 800px;
+
+  > p{padding: 80px;
+    font-size: larger;
+    color: blue;
+    font-weight: 800;
+  }
+   
+}
+
+

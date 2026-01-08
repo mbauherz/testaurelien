@@ -1,0 +1,13 @@
+.about-page {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    font-size: large;
+    margin: 2%;
+    padding: 40px;
+    background-color: brown;
+    border-radius: 15px;
+
+}

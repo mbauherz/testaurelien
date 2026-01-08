@@ -1,0 +1,9 @@
+.nav-bar {background-color: rgb(236, 172, 93);
+width: 100vw;
+height : 40px;
+display: flex;
+justify-content: space-around;
+align-items: start;
+
+
+}

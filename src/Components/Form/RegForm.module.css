@@ -1,0 +1,7 @@
+.form {
+    background-color: rgb(243, 174, 83);
+    border: 3px solid rgb(163, 60, 49);
+    padding-left: 35px;
+    width: 400px;
+    border-radius: 5px;
+}
